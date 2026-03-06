@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou Maria 👋
 
-<!--
-**maria162838/maria162838** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Ciência da Computação  
+💻 Aprendendo Desenvolvimento Web  
+📚 Atualmente estudando HTML, CSS e JavaScript  
 
-Here are some ideas to get you started:
+## 🚀 Projetos
+- Layla Design – Site desenvolvido com HTML e CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Em aprendizado
+- JavaScript
+- Git e GitHub
+- Desenvolvimento Web
+
+## 🎯 Objetivo
+Crescer na área de tecnologia e me especializar em Segurança da Informação.
